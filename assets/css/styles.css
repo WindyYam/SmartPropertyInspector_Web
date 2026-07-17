@@ -29,6 +29,98 @@ body {
   position: relative;
 }
 
+body.access-locked .viewer-wrap,
+body.access-locked .toggle-ui-btn {
+  pointer-events: none;
+}
+
+.password-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  background:
+    radial-gradient(circle at 20% 20%, #ffffffd9, transparent 50%),
+    linear-gradient(150deg, #edf4ffef, #f5fbffef, #eef8f4ef);
+  backdrop-filter: blur(6px);
+}
+
+body.access-locked .password-gate {
+  display: flex;
+}
+
+.password-gate-card {
+  width: min(420px, 100%);
+  border: 1px solid #d3e2ec;
+  border-radius: 16px;
+  padding: 22px;
+  background: #ffffffeb;
+  box-shadow: 0 22px 54px #0e2e411f;
+  display: grid;
+  gap: 10px;
+}
+
+.password-gate-title {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  color: #173649;
+}
+
+.password-gate-copy {
+  margin: 0;
+  color: #355566;
+  font-size: 0.95rem;
+}
+
+.password-gate-field {
+  margin-top: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #2a4d61;
+}
+
+.password-gate-input {
+  width: 100%;
+  border: 1px solid #b9cfde;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 0.95rem;
+  color: #173344;
+  background: #ffffff;
+}
+
+.password-gate-input:focus {
+  outline: 2px solid #7db9dd;
+  outline-offset: 1px;
+}
+
+.password-gate-error {
+  min-height: 1.2em;
+  margin: 0;
+  font-size: 0.83rem;
+  color: #b22a3b;
+}
+
+.password-gate-submit {
+  border: 1px solid #1c526b;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  font-weight: 700;
+  color: #f9fdff;
+  background: linear-gradient(180deg, #2c7598, #1f5976);
+  cursor: pointer;
+}
+
+.password-gate-submit:hover {
+  filter: brightness(1.05);
+}
+
 h1 {
   margin: 0;
   font-family: "Archivo", sans-serif;

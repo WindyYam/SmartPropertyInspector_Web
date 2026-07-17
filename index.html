@@ -12,7 +12,24 @@
     />
     <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
-  <body>
+  <body class="access-locked">
+    <div id="passwordGate" class="password-gate" role="dialog" aria-modal="true" aria-labelledby="passwordGateTitle">
+      <form id="passwordGateForm" class="password-gate-card" novalidate>
+        <h1 id="passwordGateTitle" class="password-gate-title">Private Inspection Viewer</h1>
+        <p class="password-gate-copy">Enter the site password to continue.</p>
+        <label class="password-gate-field" for="passwordGateInput">Password</label>
+        <input
+          id="passwordGateInput"
+          class="password-gate-input"
+          type="password"
+          autocomplete="current-password"
+          required
+        />
+        <p id="passwordGateError" class="password-gate-error" aria-live="polite"></p>
+        <button class="password-gate-submit" type="submit">Enter</button>
+      </form>
+    </div>
+
     <button id="toggleUiBtn" class="toggle-ui-btn" type="button" aria-pressed="false">
       Hide UI
     </button>
