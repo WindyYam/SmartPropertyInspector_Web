@@ -218,8 +218,36 @@
             <section class="tag-info-section">
               <h3>Evidence</h3>
               <div class="tag-info-grid">
-                <label class="tag-info-field"><span>Closeup Photo</span><input id="tagInfoCloseupPhoto" name="closeup_photo" type="text" placeholder="Reference or URL" required /></label>
-                <label class="tag-info-field tag-info-field-full"><span>Additional Photos</span><textarea id="tagInfoAdditionalPhotos" name="additional_photos" rows="2" placeholder="Comma-separated references or notes"></textarea></label>
+                <label class="tag-info-field">
+                  <span>Closeup Photo Reference</span>
+                  <input id="tagInfoCloseupPhoto" name="closeup_photo" type="text" placeholder="Reference or URL" />
+                </label>
+                <div class="tag-info-field evidence-photo-field tag-info-field-full">
+                  <span>Closeup Photo Capture</span>
+                  <div class="evidence-photo-actions">
+                    <button id="chooseTagInfoCloseupFileBtn" class="tag-info-secondary-btn" type="button">Upload file</button>
+                    <button id="chooseTagInfoCloseupCameraBtn" class="tag-info-secondary-btn" type="button">Take photo</button>
+                    <button id="clearTagInfoCloseupPhotoBtn" class="tag-info-secondary-btn" type="button">Remove</button>
+                  </div>
+                  <img id="tagInfoCloseupPhotoPreview" class="evidence-photo-preview hidden" src="" alt="Closeup evidence preview" />
+                  <input id="tagInfoCloseupPhotoFileInput" type="file" accept="image/*" class="tag-image-file-input" />
+                  <input id="tagInfoCloseupPhotoCameraInput" type="file" accept="image/*" capture="environment" class="tag-image-file-input" />
+                </div>
+                <label class="tag-info-field tag-info-field-full">
+                  <span>Additional Photos Reference</span>
+                  <textarea id="tagInfoAdditionalPhotos" name="additional_photos" rows="2" placeholder="Comma-separated references or notes"></textarea>
+                </label>
+                <div class="tag-info-field evidence-photo-field tag-info-field-full">
+                  <span>Additional Photos Capture</span>
+                  <div class="evidence-photo-actions">
+                    <button id="chooseTagInfoAdditionalFileBtn" class="tag-info-secondary-btn" type="button">Upload file(s)</button>
+                    <button id="chooseTagInfoAdditionalCameraBtn" class="tag-info-secondary-btn" type="button">Take photo</button>
+                    <button id="clearTagInfoAdditionalPhotosBtn" class="tag-info-secondary-btn" type="button">Clear all</button>
+                  </div>
+                  <div id="tagInfoAdditionalPhotoPreviewList" class="evidence-photo-preview-list"></div>
+                  <input id="tagInfoAdditionalPhotosFileInput" type="file" accept="image/*" multiple class="tag-image-file-input" />
+                  <input id="tagInfoAdditionalPhotosCameraInput" type="file" accept="image/*" capture="environment" class="tag-image-file-input" />
+                </div>
               </div>
             </section>
 
@@ -244,6 +272,52 @@
               <button id="saveTagInfoBtn" class="tag-info-primary-btn" type="submit">Save</button>
             </div>
           </form>
+        </section>
+      </div>
+
+      <div id="nodeNameModal" class="node-name-modal hidden" aria-hidden="true">
+        <div id="nodeNameBackdrop" class="node-name-backdrop"></div>
+        <section class="node-name-dialog" role="dialog" aria-modal="true" aria-labelledby="nodeNameTitle">
+          <h2 id="nodeNameTitle" class="node-name-title">Name this node</h2>
+          <p class="node-name-copy">Enter a name for the uploaded image.</p>
+          <label class="node-name-field" for="nodeNameInput">Node name</label>
+          <input id="nodeNameInput" class="node-name-input" type="text" maxlength="64" />
+          <div class="node-name-actions">
+            <button id="useFileNameBtn" class="node-name-secondary-btn" type="button">Use file name</button>
+            <button id="cancelNodeNameBtn" class="node-name-secondary-btn" type="button">Skip</button>
+            <button id="saveNodeNameBtn" class="node-name-primary-btn" type="button">Add node</button>
+          </div>
+        </section>
+      </div>
+
+      <div id="portalLinkModal" class="portal-link-modal hidden" aria-hidden="true">
+        <div id="portalLinkBackdrop" class="portal-link-backdrop"></div>
+        <section class="portal-link-dialog" role="dialog" aria-modal="true" aria-labelledby="portalLinkTitle">
+          <h2 id="portalLinkTitle" class="portal-link-title">Unlinked Portal</h2>
+          <p class="portal-link-copy">Choose how to configure this portal.</p>
+
+          <div class="portal-link-choice-group" role="radiogroup" aria-label="Portal action">
+            <label class="portal-link-choice">
+              <span class="portal-link-radio-row">
+                <input id="portalLinkActionLinkRadio" type="radio" name="portalLinkAction" value="link" checked />
+                <span>Link to a selected node</span>
+              </span>
+            </label>
+            <label class="portal-link-choice">
+              <span class="portal-link-radio-row">
+                <input id="portalLinkActionNextAreaRadio" type="radio" name="portalLinkAction" value="next-area" />
+                <span>Flag as next area</span>
+              </span>
+            </label>
+          </div>
+
+          <label class="portal-link-field" for="portalLinkTargetSelect">Select target node</label>
+          <select id="portalLinkTargetSelect" class="portal-link-select"></select>
+
+          <div class="portal-link-actions">
+            <button id="portalLinkOkBtn" class="portal-link-primary-btn" type="button">OK</button>
+            <button id="portalLinkCancelBtn" class="portal-link-secondary-btn" type="button">Cancel</button>
+          </div>
         </section>
       </div>
 
