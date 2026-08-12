@@ -447,6 +447,35 @@ h1 {
   cursor: pointer;
 }
 
+.tree-row-icon,
+.tree-row-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 1.1em;
+  min-width: 1.1em;
+  line-height: 1;
+}
+
+.tree-row-icon {
+  color: #3a7898;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.tree-row-chevron {
+  color: #6d8492;
+  font-size: 0.7rem;
+}
+
+.tree-row-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .level-toggle.active-node {
   background: #e8f5ff;
   border-color: #82b7d8;
@@ -524,6 +553,9 @@ h1 {
   font-family: "Archivo", sans-serif;
   font-size: 0.78rem;
   color: #203a49;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
 }
 
 .tag-section {
@@ -536,7 +568,20 @@ h1 {
   padding: 6px;
   background: #ffffff;
   display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 6px;
+  align-items: center;
+}
+
+.tag-item > .portal-label-input,
+.tag-item > .tag-controls,
+.tag-item > .tag-preview-thumb {
+  grid-column: 2;
+}
+
+.tag-item > .tag-controls,
+.tag-item > .tag-preview-thumb {
+  width: 100%;
 }
 
 .tag-controls {
@@ -1546,6 +1591,14 @@ body {
 .level-toggle.level-parent,
 .level-toggle.collapsed {
   color: #e4ecff;
+}
+
+.tree-row-icon {
+  color: #8fe5ff;
+}
+
+.tree-row-chevron {
+  color: #aab6df;
 }
 
 .portal-label-input,
