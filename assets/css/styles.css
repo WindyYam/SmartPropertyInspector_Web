@@ -1809,6 +1809,9 @@ body {
 
 .place-tag-btn,
 .place-portal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   border-radius: 9px;
   padding: 7px 9px;
   border-color: rgba(99, 230, 255, 0.35);
@@ -1817,6 +1820,17 @@ body {
   font-family: "Archivo", sans-serif;
   font-size: 0.62rem;
   letter-spacing: 0.08em;
+}
+
+.action-icon {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
 }
 
 .place-tag-btn:hover,

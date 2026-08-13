@@ -10,7 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/styles.css?v=3" />
+    <link rel="stylesheet" href="assets/css/styles.css?v=4" />
   </head>
   <body class="access-locked">
     <div id="passwordGate" class="password-gate" role="dialog" aria-modal="true" aria-labelledby="passwordGateTitle">
@@ -68,8 +68,21 @@
           <div class="portal-head">
             <h2 class="list-title">Node Portals</h2>
             <div class="portal-head-actions">
-              <button id="placeTagBtn" class="place-tag-btn" type="button" aria-label="Place tag" title="Place tag">TAG</button>
-              <button id="placeNodeBtn" class="place-portal-btn" type="button" aria-label="Place portal" title="Place portal">LINK</button>
+              <button id="placeTagBtn" class="place-tag-btn" type="button" aria-label="Place tag" title="Place tag">
+                <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 5h8l7 7-7 7-8-8V5Z" />
+                  <circle cx="8.5" cy="9" r="1.25" />
+                </svg>
+                <span class="action-label">TAG</span>
+              </button>
+              <button id="placeNodeBtn" class="place-portal-btn" type="button" aria-label="Place portal" title="Place portal">
+                <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m9.5 14.5-1 1a3.5 3.5 0 0 1-5-5l3-3a3.5 3.5 0 0 1 5 0" />
+                  <path d="m14.5 9.5 1-1a3.5 3.5 0 0 1 5 5l-3 3a3.5 3.5 0 0 1-5 0" />
+                  <path d="m8 12 8 0" />
+                </svg>
+                <span class="action-label">LINK</span>
+              </button>
             </div>
           </div>
           <p id="nodeHint" class="portal-hint">Upload images to create nodes, then select a node to view its panorama.</p>
