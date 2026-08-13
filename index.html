@@ -10,7 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/styles.css?v=3" />
   </head>
   <body class="access-locked">
     <div id="passwordGate" class="password-gate" role="dialog" aria-modal="true" aria-labelledby="passwordGateTitle">
@@ -39,10 +39,18 @@
 
       <aside id="uiOverlay" class="control-panel" aria-label="Viewer controls">
         <div class="panel-head">
-          <h1 class="panel-title">SmartProperty Demo</h1>
+          <h1 class="panel-title">Inspection Console</h1>
           <div class="title-actions">
-            <button id="importBundleBtn" class="bundle-btn" type="button" aria-label="Import scene bundle" title="Import scene bundle">📥</button>
-            <button id="exportBundleBtn" class="bundle-btn" type="button" aria-label="Export scene bundle" title="Export scene bundle">💾</button>
+            <button id="importBundleBtn" class="bundle-btn" type="button" aria-label="Import scene bundle" title="Import scene bundle">
+              <svg class="bundle-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3" />
+              </svg>
+            </button>
+            <button id="exportBundleBtn" class="bundle-btn" type="button" aria-label="Export scene bundle" title="Export scene bundle">
+              <svg class="bundle-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21V10m0 0 4 4m-4-4-4 4M5 7V4h14v3" />
+              </svg>
+            </button>
           </div>
         </div>
         <div class="upload-row">
@@ -60,8 +68,8 @@
           <div class="portal-head">
             <h2 class="list-title">Node Portals</h2>
             <div class="portal-head-actions">
-              <button id="placeTagBtn" class="place-tag-btn" type="button" aria-label="Place tag" title="Place tag">🏷</button>
-              <button id="placeNodeBtn" class="place-portal-btn" type="button" aria-label="Place portal" title="Place portal">🌀</button>
+              <button id="placeTagBtn" class="place-tag-btn" type="button" aria-label="Place tag" title="Place tag">TAG</button>
+              <button id="placeNodeBtn" class="place-portal-btn" type="button" aria-label="Place portal" title="Place portal">LINK</button>
             </div>
           </div>
           <p id="nodeHint" class="portal-hint">Upload images to create nodes, then select a node to view its panorama.</p>
