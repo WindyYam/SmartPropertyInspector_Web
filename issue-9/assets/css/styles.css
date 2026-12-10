@@ -1924,3 +1924,10 @@ textarea:focus-visible {
 .tag-image-viewer.hidden { display: none; }
 .tag-image-viewer-img { max-width: 100%; max-height: 100%; user-select: none; -webkit-user-drag: none; transform-origin: center center; }
 .tag-image-viewer-close { position: absolute; top: 12px; right: 12px; z-index: 1; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.22); color: #fff; font-size: 28px; line-height: 1; cursor: pointer; }
+
+/* Replace menu: dark opaque panel with high-contrast buttons */
+.tag-image-source-chooser { background: #1b2340; border: 1px solid #8ba4ff; box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6); }
+.tag-image-source-chooser .tag-image-source-btn { background: #2f3d78; border: 1px solid #8ba4ff; color: #ffffff; font-weight: 600; }
+.tag-image-source-chooser .tag-image-source-btn:hover { background: #4560c8; }
+.tag-image-source-chooser .tag-image-source-cancel-btn { background: transparent; border: 1px solid #8a93b8; color: #d5dbf5; }
+.tag-image-source-chooser .tag-image-source-cancel-btn:hover { background: #2a335a; }
