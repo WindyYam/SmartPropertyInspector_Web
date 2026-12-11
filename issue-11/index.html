@@ -104,7 +104,10 @@
 
       <div id="tagImageViewer" class="tag-image-viewer hidden" aria-hidden="true">
         <button id="closeTagImageViewerBtn" type="button" class="tag-image-viewer-close" aria-label="Exit image view">&times;</button>
-        <img id="tagImageViewerImg" class="tag-image-viewer-img" src="" alt="Tag image" draggable="false" />
+        <div id="tagImageViewerStage" class="tag-image-viewer-stage">
+          <img id="tagImageViewerImg" class="tag-image-viewer-img" src="" alt="Tag image" draggable="false" />
+          <svg id="tagImageViewerLayer" class="tag-annotation-layer tag-annotation-layer--readonly" aria-label="Annotations on tag image"></svg>
+        </div>
       </div>
       <div id="tagImageModal" class="tag-image-modal hidden" aria-hidden="true">
         <div id="tagImageBackdrop" class="tag-image-backdrop"></div>
