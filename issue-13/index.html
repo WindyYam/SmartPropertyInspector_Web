@@ -206,24 +206,19 @@
                 </label>
                 <label class="tag-info-field tag-info-field-full">
                   <span>Likely Cause</span>
-                  <select id="tagInfoLikelyCause" name="likely_cause">
-                    <option value="">Select likely cause</option>
-                    <option value="Water ingress">Water ingress</option>
-                    <option value="Age-related wear">Age-related wear</option>
-                    <option value="Poor installation">Poor installation</option>
-                    <option value="Impact damage">Impact damage</option>
-                    <option value="Corrosion">Corrosion</option>
-                    <option value="Material fatigue">Material fatigue</option>
-                    <option value="Wear and tear">Wear and tear</option>
-                    <option value="Vandalism">Vandalism</option>
-                    <option value="Vegetation growth">Vegetation growth</option>
-                    <option value="Custom">Custom</option>
-                  </select>
+                  <input id="tagInfoLikelyCause" name="likely_cause" type="text" list="likelyCauseSuggestions" />
                 </label>
-                <label id="tagInfoLikelyCauseCustomField" class="tag-info-field tag-info-field-full is-hidden">
-                  <span>Custom Likely Cause</span>
-                  <input id="tagInfoLikelyCauseCustom" name="likely_cause_custom" type="text" />
-                </label>
+                <datalist id="likelyCauseSuggestions">
+                  <option value="Water ingress"></option>
+                  <option value="Age-related wear"></option>
+                  <option value="Poor installation"></option>
+                  <option value="Impact damage"></option>
+                  <option value="Corrosion"></option>
+                  <option value="Material fatigue"></option>
+                  <option value="Wear and tear"></option>
+                  <option value="Vandalism"></option>
+                  <option value="Vegetation growth"></option>
+                </datalist>
               </div>
             </section>
 
