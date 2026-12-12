@@ -818,6 +818,23 @@ h1 {
   color: #1d3040;
 }
 
+.tag-image-title-input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #c9dbe7;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-family: "Archivo", sans-serif;
+  font-size: 0.98rem;
+  color: #1d3040;
+  background: #ffffff;
+}
+
+.tag-image-title-input:focus {
+  outline: 2px solid #b9ddf2;
+  outline-offset: 1px;
+}
+
 .tag-image-close-btn {
   border: 1px solid #bfd3e0;
   border-radius: 8px;
@@ -1356,6 +1373,7 @@ h1 {
 }
 
 .evidence-photo-preview {
+  cursor: zoom-in;
   width: min(320px, 100%);
   max-height: 220px;
   object-fit: cover;
