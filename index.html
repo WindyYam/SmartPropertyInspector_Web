@@ -111,9 +111,9 @@
       </div>
       <div id="tagImageModal" class="tag-image-modal hidden" aria-hidden="true">
         <div id="tagImageBackdrop" class="tag-image-backdrop"></div>
-        <section class="tag-image-dialog" role="dialog" aria-modal="true" aria-labelledby="tagImageTitle">
+        <section class="tag-image-dialog" role="dialog" aria-modal="true" aria-label="Tag information">
           <div class="tag-image-head">
-            <h2 id="tagImageTitle" class="tag-image-title">Tag image</h2>
+            <input id="tagImageTitle" type="text" class="tag-image-title-input" placeholder="Tag name" aria-label="Tag name" />
             <button id="closeTagImageModalBtn" type="button" class="tag-image-close-btn" aria-label="Close enlarged tag image">Close</button>
           </div>
           <div id="tagImageStage" class="tag-image-stage">
@@ -226,19 +226,24 @@
                 </label>
                 <label class="tag-info-field tag-info-field-full">
                   <span>Likely Cause</span>
-                  <input id="tagInfoLikelyCause" name="likely_cause" type="text" list="likelyCauseSuggestions" />
+                  <select id="tagInfoLikelyCause" name="likely_cause">
+                    <option value="">Select cause</option>
+                    <option value="Water ingress">Water ingress</option>
+                    <option value="Age-related wear">Age-related wear</option>
+                    <option value="Poor installation">Poor installation</option>
+                    <option value="Impact damage">Impact damage</option>
+                    <option value="Corrosion">Corrosion</option>
+                    <option value="Material fatigue">Material fatigue</option>
+                    <option value="Wear and tear">Wear and tear</option>
+                    <option value="Vandalism">Vandalism</option>
+                    <option value="Vegetation growth">Vegetation growth</option>
+                    <option value="Other">Other</option>
+                  </select>
                 </label>
-                <datalist id="likelyCauseSuggestions">
-                  <option value="Water ingress"></option>
-                  <option value="Age-related wear"></option>
-                  <option value="Poor installation"></option>
-                  <option value="Impact damage"></option>
-                  <option value="Corrosion"></option>
-                  <option value="Material fatigue"></option>
-                  <option value="Wear and tear"></option>
-                  <option value="Vandalism"></option>
-                  <option value="Vegetation growth"></option>
-                </datalist>
+                <label id="tagInfoLikelyCauseOtherField" class="tag-info-field tag-info-field-full is-hidden">
+                  <span>Other Cause</span>
+                  <input id="tagInfoLikelyCauseOther" name="likely_cause_other" type="text" maxlength="120" placeholder="Describe the likely cause" />
+                </label>
               </div>
             </section>
 
